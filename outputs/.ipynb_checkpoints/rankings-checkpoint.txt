@@ -1,0 +1,50 @@
+
+QUERY: economic recession and financial markets
+----------------------------------------
+doc_7.txt: 0.1050
+doc_1.txt: 0.0587
+doc_2.txt: 0.0000
+doc_3.txt: 0.0000
+doc_4.txt: 0.0000
+doc_5.txt: 0.0000
+doc_6.txt: 0.0000
+
+QUERY: airline industry regulations
+----------------------------------------
+doc_3.txt: 0.0605
+doc_5.txt: 0.0379
+doc_6.txt: 0.0361
+doc_1.txt: 0.0176
+doc_2.txt: 0.0000
+doc_4.txt: 0.0000
+doc_7.txt: 0.0000
+
+QUERY: Russia and Ukraine war updates
+----------------------------------------
+doc_7.txt: 0.0423
+doc_1.txt: 0.0000
+doc_2.txt: 0.0000
+doc_3.txt: 0.0000
+doc_4.txt: 0.0000
+doc_5.txt: 0.0000
+doc_6.txt: 0.0000
+
+QUERY: political policy and government actions
+----------------------------------------
+doc_4.txt: 0.0612
+doc_1.txt: 0.0323
+doc_6.txt: 0.0295
+doc_5.txt: 0.0292
+doc_7.txt: 0.0205
+doc_3.txt: 0.0153
+doc_2.txt: 0.0091
+
+QUERY: environment and climate change effects
+----------------------------------------
+doc_2.txt: 0.1413
+doc_1.txt: 0.1112
+doc_6.txt: 0.0910
+doc_3.txt: 0.0878
+doc_4.txt: 0.0708
+doc_7.txt: 0.0681
+doc_5.txt: 0.0342

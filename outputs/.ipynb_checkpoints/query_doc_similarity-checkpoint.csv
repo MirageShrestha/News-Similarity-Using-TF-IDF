@@ -1,0 +1,36 @@
+Query,Document,Similarity
+economic recession and financial markets,doc_7.txt,0.10501777607030216
+economic recession and financial markets,doc_1.txt,0.05870069837120295
+economic recession and financial markets,doc_2.txt,0.0
+economic recession and financial markets,doc_3.txt,0.0
+economic recession and financial markets,doc_4.txt,0.0
+economic recession and financial markets,doc_5.txt,0.0
+economic recession and financial markets,doc_6.txt,0.0
+airline industry regulations,doc_3.txt,0.060509380186031615
+airline industry regulations,doc_5.txt,0.03785577979337054
+airline industry regulations,doc_6.txt,0.036147239858998856
+airline industry regulations,doc_1.txt,0.01755358830042537
+airline industry regulations,doc_2.txt,0.0
+airline industry regulations,doc_4.txt,0.0
+airline industry regulations,doc_7.txt,0.0
+Russia and Ukraine war updates,doc_7.txt,0.042342241703481054
+Russia and Ukraine war updates,doc_1.txt,0.0
+Russia and Ukraine war updates,doc_2.txt,0.0
+Russia and Ukraine war updates,doc_3.txt,0.0
+Russia and Ukraine war updates,doc_4.txt,0.0
+Russia and Ukraine war updates,doc_5.txt,0.0
+Russia and Ukraine war updates,doc_6.txt,0.0
+political policy and government actions,doc_4.txt,0.061157058734144246
+political policy and government actions,doc_1.txt,0.03226716384230035
+political policy and government actions,doc_6.txt,0.029471605797119438
+political policy and government actions,doc_5.txt,0.029169915220635438
+political policy and government actions,doc_7.txt,0.020505961246967148
+political policy and government actions,doc_3.txt,0.015268581685256575
+political policy and government actions,doc_2.txt,0.009094122134877793
+environment and climate change effects,doc_2.txt,0.14128318442407947
+environment and climate change effects,doc_1.txt,0.1112383382140636
+environment and climate change effects,doc_6.txt,0.09102577909180194
+environment and climate change effects,doc_3.txt,0.08782223375958136
+environment and climate change effects,doc_4.txt,0.07083693379281789
+environment and climate change effects,doc_7.txt,0.06814658362945467
+environment and climate change effects,doc_5.txt,0.03419343095953666
